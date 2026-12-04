@@ -11,7 +11,7 @@ import (
 
 	"github.com/hanzoai/vfs/pkg/backend"
 	_ "github.com/hanzoai/vfs/pkg/backend/file" // register the file:// opener
-	"github.com/luxfi/age"
+	"lux.network/age"
 )
 
 // roundTrip writes keys into a source DB, snapshots+increments to a vfs backend,

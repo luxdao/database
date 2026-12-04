@@ -6,8 +6,8 @@ package linkeddb
 import (
 	"math"
 
-	"github.com/luxfi/database/codec"
-	"github.com/luxfi/database/codec/linear"
+	"lux.network/database/codec"
+	"lux.network/database/codec/linear"
 )
 
 const CodecVersion = 0

@@ -6,10 +6,10 @@
 package factory
 
 import (
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/leveldb"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/metric"
+	"lux.network/database"
+	"lux.network/database/leveldb"
+	log "lux.network/log"
+	"lux.network/metric"
 )
 
 func init() {

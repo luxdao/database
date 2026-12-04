@@ -6,9 +6,9 @@
 package manager
 
 import (
-	db "github.com/luxfi/database"
-	"github.com/luxfi/database/leveldb"
-	"github.com/luxfi/metric"
+	db "lux.network/database"
+	"lux.network/database/leveldb"
+	"lux.network/metric"
 )
 
 func init() {

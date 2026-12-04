@@ -8,8 +8,8 @@ import (
 	"io"
 	"time"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/metric"
+	"lux.network/database"
+	"lux.network/metric"
 )
 
 const methodLabel = "method"

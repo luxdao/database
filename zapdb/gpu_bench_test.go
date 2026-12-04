@@ -10,8 +10,8 @@ import (
 	"math/rand"
 	"testing"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/metric"
+	"lux.network/database"
+	"lux.network/metric"
 	"github.com/stretchr/testify/require"
 )
 

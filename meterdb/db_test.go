@@ -9,12 +9,12 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/luxfi/metric"
+	"lux.network/metric"
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/metric"
+	"lux.network/database"
+	"lux.network/database/memdb"
+	"lux.network/metric"
 )
 
 func TestInterface(t *testing.T) {

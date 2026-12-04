@@ -21,7 +21,7 @@ import (
 	awsconfig "github.com/aws/aws-sdk-go-v2/config"
 	"github.com/aws/aws-sdk-go-v2/credentials"
 	awss3 "github.com/aws/aws-sdk-go-v2/service/s3"
-	"github.com/luxfi/database/zapdb"
+	"lux.network/database/zapdb"
 )
 
 func TestLiveFactoryBaseDBAutoReplicates(t *testing.T) {

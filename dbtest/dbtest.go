@@ -15,9 +15,9 @@ import (
 	"go.uber.org/mock/gomock"
 	"golang.org/x/sync/errgroup"
 
-	"github.com/luxfi/crypto"
-	db "github.com/luxfi/database"
-	"github.com/luxfi/database/databasemock"
+	"lux.network/crypto"
+	db "lux.network/database"
+	"lux.network/database/databasemock"
 )
 
 const (

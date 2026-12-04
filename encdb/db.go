@@ -13,8 +13,8 @@ import (
 
 	"golang.org/x/crypto/chacha20poly1305"
 
-	"github.com/luxfi/crypto/hash"
-	"github.com/luxfi/database"
+	"lux.network/crypto/hash"
+	"lux.network/database"
 )
 
 var (

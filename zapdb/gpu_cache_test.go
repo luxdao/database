@@ -9,11 +9,11 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/luxfi/metric"
+	"lux.network/metric"
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/dbtest"
+	"lux.network/database"
+	"lux.network/database/dbtest"
 )
 
 // newGPUDB creates a database with GPU caching enabled

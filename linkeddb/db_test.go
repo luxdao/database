@@ -6,8 +6,8 @@ package linkeddb
 import (
 	"testing"
 
-	"github.com/luxfi/database/dbtest"
-	"github.com/luxfi/database/memdb"
+	"lux.network/database/dbtest"
+	"lux.network/database/memdb"
 )
 
 func TestInterface(t *testing.T) {

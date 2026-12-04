@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/age"
+	"lux.network/age"
 )
 
 // TestPQKeyOutOfBox: a key file is generated on first use (ML-KEM-768 hybrid),

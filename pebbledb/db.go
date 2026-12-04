@@ -14,8 +14,8 @@ import (
 
 	"github.com/cockroachdb/pebble"
 	"github.com/cockroachdb/pebble/bloom"
-	database "github.com/luxfi/database"
-	"github.com/luxfi/metric"
+	database "lux.network/database"
+	"lux.network/metric"
 )
 
 const (

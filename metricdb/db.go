@@ -7,8 +7,8 @@ import (
 	"context"
 	"time"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/metric"
+	"lux.network/database"
+	"lux.network/metric"
 )
 
 // Database wraps a database and records metrics for each operation.

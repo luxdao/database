@@ -6,7 +6,7 @@
 package leveldb
 
 import (
-	"github.com/luxfi/database"
+	"lux.network/database"
 	"github.com/syndtr/goleveldb/leveldb"
 )
 

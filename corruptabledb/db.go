@@ -9,8 +9,8 @@ import (
 	"io"
 	"sync"
 
-	"github.com/luxfi/database"
-	log "github.com/luxfi/log"
+	"lux.network/database"
+	log "lux.network/log"
 )
 
 var (

@@ -8,7 +8,7 @@ import (
 	"maps"
 	"slices"
 
-	database "github.com/luxfi/database"
+	database "lux.network/database"
 )
 
 // iterator is an iterator over the in-memory database.

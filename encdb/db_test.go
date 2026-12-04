@@ -11,8 +11,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/memdb"
+	"lux.network/database"
+	"lux.network/database/memdb"
 )
 
 const testPassword = "lol totally a secure password" //nolint:gosec

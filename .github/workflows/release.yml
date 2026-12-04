@@ -86,4 +86,4 @@ jobs:
     
     - name: Update Go Module Index
       run: |
-        curl -X POST https://proxy.golang.org/github.com/luxfi/database/@v/${{ github.ref_name }}.info
+        curl -X POST https://proxy.golang.org/lux.network/database/@v/${{ github.ref_name }}.info

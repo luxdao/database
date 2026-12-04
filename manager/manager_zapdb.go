@@ -4,9 +4,9 @@
 package manager
 
 import (
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/zapdb"
-	"github.com/luxfi/metric"
+	"lux.network/database"
+	"lux.network/database/zapdb"
+	"lux.network/metric"
 )
 
 func newBadgerDB(path string, configBytes []byte, namespace string, metrics metric.Registerer) (database.Database, error) {

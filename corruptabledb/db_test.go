@@ -11,11 +11,11 @@ import (
 	"github.com/stretchr/testify/require"
 	"go.uber.org/mock/gomock"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/databasemock"
-	"github.com/luxfi/database/dbtest"
-	"github.com/luxfi/database/memdb"
-	log "github.com/luxfi/log"
+	"lux.network/database"
+	"lux.network/database/databasemock"
+	"lux.network/database/dbtest"
+	"lux.network/database/memdb"
+	log "lux.network/log"
 )
 
 var errTest = errors.New("non-nil error")

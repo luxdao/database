@@ -8,7 +8,7 @@ package leveldb
 import (
 	"github.com/syndtr/goleveldb/leveldb"
 
-	metric "github.com/luxfi/metric"
+	metric "lux.network/metric"
 )
 
 var levelLabels = []string{"level"}

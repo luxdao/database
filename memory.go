@@ -7,7 +7,7 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/luxfi/metric"
+	"lux.network/metric"
 )
 
 // MemoryManager provides memory management utilities.

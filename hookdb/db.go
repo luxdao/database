@@ -11,7 +11,7 @@ import (
 	"io"
 	"sync"
 
-	"github.com/luxfi/database"
+	"lux.network/database"
 )
 
 var (

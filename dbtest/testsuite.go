@@ -24,7 +24,7 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/luxfi/geth/ethdb"
+	"lux.network/geth/ethdb"
 )
 
 // TestDatabaseSuite runs a suite of tests against a KeyValueStore database

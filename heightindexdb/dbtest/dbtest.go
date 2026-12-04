@@ -11,7 +11,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/database"
+	"lux.network/database"
 )
 
 // TestSuite runs a comprehensive test suite against any HeightIndex implementation.

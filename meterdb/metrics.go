@@ -6,7 +6,7 @@ package meterdb
 import (
 	"fmt"
 
-	"github.com/luxfi/metric"
+	"lux.network/metric"
 )
 
 func newSizeMetric(namespace, name string, reg metric.Metrics, errs *metric.Errs) metric.Averager {

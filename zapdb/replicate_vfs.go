@@ -8,7 +8,7 @@ package zapdb
 // vfsReplicator streams ZapDB backups to an object store through
 // github.com/hanzoai/vfs (its pluggable Backend → the s3:// backend), which
 // talks to a github.com/hanzoai/s3 server (S3-wire-compatible). Objects are
-// age-encrypted with github.com/luxfi/age. Layout, env, and naming match the
+// age-encrypted with lux.network/age. Layout, env, and naming match the
 // github.com/hanzoai/replicate conventions (REPLICATE_* env, snap/ + inc/
 // prefixes, .zap.age suffix) so the same bucket + identity interoperate with
 // the SQLite-side replicate engine — ZapDB just carries Badger Backup()/Load()
@@ -34,10 +34,10 @@ import (
 	"github.com/hanzoai/vfs/pkg/backend"
 	_ "github.com/hanzoai/vfs/pkg/backend/s3" // register the s3:// opener
 	"github.com/klauspost/compress/zstd"
-	"github.com/luxfi/age"
-	log "github.com/luxfi/log"
-	zdb "github.com/luxfi/zapdb"
-	"github.com/luxfi/zapdb/pb"
+	"lux.network/age"
+	log "lux.network/log"
+	zdb "lux.network/zapdb"
+	"lux.network/zapdb/pb"
 )
 
 // zstd decode codec for restore — DecodeAll is safe for concurrent use. The

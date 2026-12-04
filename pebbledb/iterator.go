@@ -13,7 +13,7 @@ import (
 
 	"github.com/cockroachdb/pebble"
 
-	"github.com/luxfi/database"
+	"lux.network/database"
 )
 
 var (

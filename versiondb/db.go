@@ -10,8 +10,8 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/memdb"
+	"lux.network/database"
+	"lux.network/database/memdb"
 )
 
 var (

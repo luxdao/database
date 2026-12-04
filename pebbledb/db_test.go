@@ -11,8 +11,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/dbtest"
+	"lux.network/database"
+	"lux.network/database/dbtest"
 )
 
 func newDB(t testing.TB) database.Database {

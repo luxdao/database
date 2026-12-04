@@ -2,14 +2,14 @@
 // See the file LICENSE for licensing terms.
 
 // Package badgerdb provides backwards compatibility for code importing
-// github.com/luxfi/database/badgerdb. The implementation has moved to
-// github.com/luxfi/database/zapdb.
+// lux.network/database/badgerdb. The implementation has moved to
+// lux.network/database/zapdb.
 package badgerdb
 
 import (
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/zapdb"
-	"github.com/luxfi/metric"
+	"lux.network/database"
+	"lux.network/database/zapdb"
+	"lux.network/metric"
 )
 
 const Name = zapdb.Name

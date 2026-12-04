@@ -17,12 +17,12 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/age"
-	"github.com/luxfi/database"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/metric"
-	zdb "github.com/luxfi/zapdb"
-	"github.com/luxfi/zapdb/options"
+	"lux.network/age"
+	"lux.network/database"
+	log "lux.network/log"
+	"lux.network/metric"
+	zdb "lux.network/zapdb"
+	"lux.network/zapdb/options"
 )
 
 var (

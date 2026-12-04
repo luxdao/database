@@ -23,7 +23,7 @@ var (
 //	u16 version | u32 ciphertext_len | ciphertext | u32 nonce_len | nonce
 //
 // Big-endian. Replaces the prior linearcodec.Marshal path so the encdb
-// package no longer depends on github.com/luxfi/codec.
+// package no longer depends on lux.network/codec.
 func marshalEncryptedValue(v *encryptedValue) ([]byte, error) {
 	const headerLen = 2 + 4 + 4
 	if uint64(len(v.Ciphertext)) > uint64(^uint32(0)) {

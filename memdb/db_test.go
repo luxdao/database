@@ -6,7 +6,7 @@ package memdb
 import (
 	"testing"
 
-	database "github.com/luxfi/database"
+	database "lux.network/database"
 	"github.com/stretchr/testify/require"
 )
 

@@ -20,9 +20,9 @@ import (
 	"io"
 
 	"github.com/klauspost/compress/zstd"
-	"github.com/luxfi/age"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/zapdb/pb"
+	"lux.network/age"
+	log "lux.network/log"
+	"lux.network/zapdb/pb"
 )
 
 // runChangeFeed subscribes to every committed write for the life of ctx and

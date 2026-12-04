@@ -9,13 +9,13 @@ import (
 	"os"
 	"sync"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/database/meterdb"
-	"github.com/luxfi/database/versiondb"
-	"github.com/luxfi/database/zapdb"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/metric"
+	"lux.network/database"
+	"lux.network/database/memdb"
+	"lux.network/database/meterdb"
+	"lux.network/database/versiondb"
+	"lux.network/database/zapdb"
+	log "lux.network/log"
+	"lux.network/metric"
 )
 
 // DatabaseFactory is a function that creates a database

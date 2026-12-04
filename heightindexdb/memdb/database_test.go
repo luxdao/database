@@ -6,8 +6,8 @@ package memdb
 import (
 	"testing"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/heightindexdb/dbtest"
+	"lux.network/database"
+	"lux.network/database/heightindexdb/dbtest"
 )
 
 // TestDatabase runs the complete test suite against memdb implementation

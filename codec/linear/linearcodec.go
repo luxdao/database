@@ -10,7 +10,7 @@ import (
 	"math"
 	"reflect"
 
-	"github.com/luxfi/database/codec"
+	"lux.network/database/codec"
 )
 
 var (

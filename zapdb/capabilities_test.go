@@ -8,10 +8,10 @@ package zapdb
 import (
 	"testing"
 
-	"github.com/luxfi/metric"
+	"lux.network/metric"
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/database"
+	"lux.network/database"
 )
 
 // The property that makes a Sequence worth having over an in-memory counter:

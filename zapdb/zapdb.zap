@@ -3,7 +3,7 @@
 # Canonical, language-agnostic wire format for a ZapDB (Badger fork) backup
 # stream: a length-framed sequence of KV records. This is the SINGLE SOURCE OF
 # TRUTH that replaces the hand-rolled sequential encoder in
-# github.com/luxfi/zapdb/pb/marshal_zap.go (which is "zap" in name only — a
+# lux.network/zapdb/pb/marshal_zap.go (which is "zap" in name only — a
 # sequential [u32 len][bytes]… layout with no fixed offsets and no zero-copy
 # reads).
 #

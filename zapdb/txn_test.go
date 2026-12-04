@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/database"
+	"lux.network/database"
 )
 
 func newTestDB(t *testing.T) *Database {

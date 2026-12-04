@@ -10,7 +10,7 @@ import (
 
 	"github.com/cockroachdb/pebble"
 
-	database "github.com/luxfi/database"
+	database "lux.network/database"
 )
 
 var _ database.Batch = (*batch)(nil)

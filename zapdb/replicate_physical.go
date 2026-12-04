@@ -32,9 +32,9 @@ import (
 
 	"github.com/hanzoai/vfs/pkg/backend"
 	"github.com/klauspost/compress/zstd"
-	"github.com/luxfi/age"
-	log "github.com/luxfi/log"
-	zdb "github.com/luxfi/zapdb"
+	"lux.network/age"
+	log "lux.network/log"
+	zdb "lux.network/zapdb"
 )
 
 // physExt is the object suffix for a physical snapshot: a tar of the LSM dir,

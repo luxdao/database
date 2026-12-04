@@ -4,7 +4,7 @@
 package zapdb
 
 import (
-	"github.com/luxfi/database"
+	"lux.network/database"
 )
 
 // Compile-time proof that this backend carries the optional capabilities, so

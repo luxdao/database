@@ -8,7 +8,7 @@ import (
 	"io"
 	"sync"
 
-	"github.com/luxfi/database"
+	"lux.network/database"
 )
 
 // Database partitions a database into a sub-database by prefixing all keys with

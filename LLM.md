@@ -7,8 +7,8 @@ Go package for Lux blockchain - database
 ## Package Information
 
 - **Type**: go
-- **Module**: github.com/luxfi/database
-- **Repository**: github.com/luxfi/database
+- **Module**: lux.network/database
+- **Repository**: lux.network/database
 
 ## Directory Structure
 
@@ -62,7 +62,7 @@ go test -v ./...
 ## Integration with Lux Ecosystem
 
 This package is part of the Lux blockchain ecosystem. See the main documentation at:
-- GitHub: https://github.com/luxfi
+- GitHub: https://github.com/luxdao
 - Docs: https://docs.lux.network
 
 ## Codec Blob Cap

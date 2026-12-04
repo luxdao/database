@@ -8,8 +8,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	database "github.com/luxfi/database"
-	"github.com/luxfi/database/memdb"
+	database "lux.network/database"
+	"lux.network/database/memdb"
 )
 
 func TestLinkedDB(t *testing.T) {

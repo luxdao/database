@@ -9,10 +9,10 @@ import (
 	"time"
 
 	"github.com/klauspost/compress/zstd"
-	"github.com/luxfi/cache"
-	"github.com/luxfi/compress"
-	"github.com/luxfi/concurrent"
-	"github.com/luxfi/metric"
+	"lux.network/cache"
+	"lux.network/compress"
+	"lux.network/concurrent"
+	"lux.network/metric"
 )
 
 // BadgerDBWithCache wraps BadgerDB with caching and compression optimizations

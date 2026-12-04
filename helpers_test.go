@@ -11,7 +11,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	luxmath "github.com/luxfi/math"
+	luxmath "lux.network/math"
 )
 
 func TestSortednessUint64(t *testing.T) {

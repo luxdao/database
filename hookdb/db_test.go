@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/database/memdb"
+	"lux.network/database/memdb"
 	"github.com/stretchr/testify/require"
 )
 

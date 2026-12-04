@@ -5,8 +5,8 @@ import (
 	"io"
 	"testing"
 
-	"github.com/luxfi/age"
-	"github.com/luxfi/zapdb/pb"
+	"lux.network/age"
+	"lux.network/zapdb/pb"
 )
 
 // realisticDelta builds n trie-like changed KVs: 32-byte keys + ~100-byte values,

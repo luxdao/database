@@ -17,8 +17,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/luxfi/age"
-	log "github.com/luxfi/log"
+	"lux.network/age"
+	log "lux.network/log"
 )
 
 // resolveReplicationIdentity returns the age identity used to DECRYPT backups:

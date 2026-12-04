@@ -6,7 +6,7 @@ package memdb
 import (
 	"sync"
 
-	"github.com/luxfi/database"
+	"lux.network/database"
 )
 
 var _ database.HeightIndex = (*Database)(nil)

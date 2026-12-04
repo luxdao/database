@@ -10,13 +10,13 @@ import (
 	"path/filepath"
 	"sync"
 
-	db "github.com/luxfi/database"
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/database/meterdb"
-	"github.com/luxfi/database/prefixdb"
-	"github.com/luxfi/database/versiondb"
-	"github.com/luxfi/database/zapdb"
-	"github.com/luxfi/metric"
+	db "lux.network/database"
+	"lux.network/database/memdb"
+	"lux.network/database/meterdb"
+	"lux.network/database/prefixdb"
+	"lux.network/database/versiondb"
+	"lux.network/database/zapdb"
+	"lux.network/metric"
 )
 
 // DatabaseCreator is a function that creates a database

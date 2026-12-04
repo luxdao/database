@@ -7,7 +7,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/luxfi/database/memdb"
+	"lux.network/database/memdb"
 )
 
 // startReplicationIfBase must be a pure pass-through unless this is the base DB

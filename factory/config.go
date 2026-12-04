@@ -4,9 +4,9 @@
 package factory
 
 import (
-	"github.com/luxfi/database"
-	"github.com/luxfi/log"
-	"github.com/luxfi/metric"
+	"lux.network/database"
+	"lux.network/log"
+	"lux.network/metric"
 )
 
 // DatabaseConfig is a convenience struct for database configuration

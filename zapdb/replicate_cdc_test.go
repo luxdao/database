@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	zdb "github.com/luxfi/zapdb"
-	"github.com/luxfi/zapdb/pb"
+	zdb "lux.network/zapdb"
+	"lux.network/zapdb/pb"
 )
 
 // frameKVList frames changes exactly like db.Backup — [u64-LE len][marshaled

@@ -9,7 +9,7 @@ import (
 	"errors"
 
 	"github.com/cockroachdb/pebble"
-	database "github.com/luxfi/database"
+	database "lux.network/database"
 )
 
 var (

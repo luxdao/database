@@ -6,7 +6,7 @@ package zapdb
 import (
 	"testing"
 
-	zdb "github.com/luxfi/zapdb"
+	zdb "lux.network/zapdb"
 )
 
 // TestSyncWritesConfigIsThreeValued pins the distinction the old plain-bool

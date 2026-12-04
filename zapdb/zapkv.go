@@ -5,7 +5,7 @@ package zapdb
 
 // Canonical ZAP encoding for a KV record — the wire format defined in the
 // colocated schema ./zapdb.zap (written in the ZAP format whose layout rules
-// live in github.com/zap-proto/zap-spec). Unlike luxfi/zapdb's pb.marshal_zap
+// live in github.com/zap-proto/zap-spec). Unlike lux.network/zapdb's pb.marshal_zap
 // (a sequential [u32 len][bytes]… layout that is "zap" in name only), this is a
 // true ZAP struct: a fixed 48-byte header of scalars and (offset:u32, length:u32)
 // pointer pairs, with payloads in the heap area that follows. Any field resolves
@@ -14,7 +14,7 @@ package zapdb
 //
 // This is the prototype runtime for moving the ZapDB backup codec onto the
 // canonical schema. See zapkv_test.go for byte-stability + zero-copy proof and
-// the package doc note on why this is not yet wired into luxfi/zapdb's backup.
+// the package doc note on why this is not yet wired into lux.network/zapdb's backup.
 
 import (
 	"encoding/binary"

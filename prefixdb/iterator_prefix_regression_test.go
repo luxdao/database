@@ -7,9 +7,9 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/dbtest"
-	"github.com/luxfi/database/memdb"
+	"lux.network/database"
+	"lux.network/database/dbtest"
+	"lux.network/database/memdb"
 )
 
 // TestIteratorPrefixOnlyWithInterveningSubPrefixes is the regression for the

@@ -10,7 +10,7 @@ import (
 	"maps"
 	"sync"
 
-	database "github.com/luxfi/database"
+	database "lux.network/database"
 )
 
 const (

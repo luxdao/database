@@ -7,8 +7,8 @@ import (
 	"bytes"
 	"time"
 
-	"github.com/luxfi/database"
-	zdb "github.com/luxfi/zapdb"
+	"lux.network/database"
+	zdb "lux.network/zapdb"
 )
 
 // txnWrap adapts a zdb.Txn to database.Txn.

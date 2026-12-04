@@ -7,9 +7,9 @@ import (
 	"slices"
 	"sync"
 
-	"github.com/luxfi/cache"
-	"github.com/luxfi/cache/lru"
-	"github.com/luxfi/database"
+	"lux.network/cache"
+	"lux.network/cache/lru"
+	"lux.network/database"
 )
 
 const (
